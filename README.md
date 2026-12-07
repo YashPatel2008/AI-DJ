@@ -117,3 +117,7 @@ The installed packages are heavyweight audio/ML dependencies; consult
 Only use music you own or are authorized to process. AIDJ does not grant rights
 to any input track or generated mix. Add a project license before redistributing
 the code if you want to specify reuse terms.
+
+---
+
+<sub>Built by <a href="https://yashpatel2008.github.io">Yash Patel</a> · CS + BBA @ University of Waterloo</sub>

@@ -1,0 +1,17 @@
+# OS
+.DS_Store
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+# Generated audio and analysis (large, and may contain copyrighted material)
+*.wav
+*.mp3
+*.flac
+*.m4a
+separated_output/
+songs/
+cache/
+mix_output.wav
+.features_msaf_tmp.json
